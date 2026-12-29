@@ -1,6 +1,6 @@
 [build-system]
 requires = [
-    "setuptools>=62.6,<83",
+    "setuptools>=62.6,<85",
     "setuptools-scm>=6.2,<10",
 ]
 build-backend = "setuptools.build_meta"
